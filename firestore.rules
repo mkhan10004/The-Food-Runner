@@ -1,0 +1,67 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function uid() {
+      return request.auth.uid;
+    }
+
+    function isDriver() {
+      return signedIn() && request.auth.token.get('role', '') == 'driver';
+    }
+
+    function isParty(order) {
+      return signedIn() &&
+        (order.customer == uid() ||
+          order.driver == uid() ||
+          (request.auth.token.get('role', '') == 'restaurant' &&
+            request.auth.token.get('shop', '') == order.shop));
+    }
+
+    match /restaurants/{shop} {
+      allow read: if signedIn();
+
+      match /menu/{item} {
+        allow read: if signedIn();
+      }
+
+    }
+
+    match /orders/{id} {
+      allow read: if isParty(resource.data);
+
+      match /events/{eventId} {
+        allow read: if isParty(
+          get(/databases/$(database)/documents/orders/$(id)).data
+        );
+      }
+
+      match /tracking/{pointId} {
+        allow get: if isParty(
+          get(/databases/$(database)/documents/orders/$(id)).data
+        );
+      }
+
+      match /reviews/{reviewerId} {
+        allow get: if signedIn() &&
+          uid() == reviewerId &&
+          get(/databases/$(database)/documents/orders/$(id)).data.customer == uid();
+      }
+
+      match /declines/{driverId} {
+        allow get: if isDriver() && uid() == driverId;
+      }
+    }
+
+    match /availableOrders/{id} {
+      allow read: if isDriver() && resource.data.stage == 'ready';
+    }
+
+    match /drivers/{driverId} {
+      allow get: if signedIn() && uid() == driverId;
+    }
+  }
+}
