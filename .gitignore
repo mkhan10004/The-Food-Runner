@@ -1,0 +1,15 @@
+.dart_tool/
+build/
+.local/
+.firebase/
+node_modules/
+*.log
+.idea/
+android/local.properties
+android/.gradle/
+android/key.properties
+*.jks
+*.keystore
+.secret.local
+.env*
+!*.example

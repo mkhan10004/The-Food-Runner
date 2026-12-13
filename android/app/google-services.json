@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983298088664",
+    "project_id": "project2-d5b5f",
+    "storage_bucket": "project2-d5b5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983298088664:android:997ba7e4e3b469f6fb81ad",
+        "android_client_info": {
+          "package_name": "edu.gsu.codingmaster.food_runner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlcIbarut_vPlBxGfZZN4qzyj1HMPdvOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+✔ Scenario 01 / normal (1.550832ms)
+✔ Scenario 02 / normal (0.18276ms)
+✔ Scenario 03 / normal (0.408644ms)
+✔ Scenario 04 / normal (7.974112ms)
+✔ Scenario 05 / offline (0.381343ms)
+✔ Scenario 06 / normal (0.137954ms)
+✔ Scenario 07 / normal (0.365199ms)
+✔ Scenario 08 / staleA (0.185214ms)
+✔ Scenario 09 / normal (0.347043ms)
+✔ Scenario 10 / normal (0.294074ms)
+✔ Scenario 11 / invalid-output (0.153927ms)
+✔ Scenario 12 / timeout (0.213365ms)
+✔ Capacity and time boundaries (0.276358ms)
+✔ Validated ranked service output selects the known alias (0.608348ms)
+✔ Recovery: unknown ID (0.478497ms)
+✔ Recovery: timeout (0.240335ms)
+✔ Recovery: 429 (0.185624ms)
+✔ No feasible driver abstains before calling the provider (0.868584ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 119.623276

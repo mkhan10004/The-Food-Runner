@@ -1,0 +1,1 @@
+{"name":"food-runner-backend","private":true,"main":"index.js","engines":{"node":"22"},"scripts":{"seed":"node seed.js","test":"node --test domain.test.js","evaluate":"node evaluate.js"},"dependencies":{"firebase-admin":"^13.0.0","firebase-functions":"^6.4.0"}}

@@ -1,0 +1,7 @@
+rules_version = '2';
+service firebase.storage { match /b/{bucket}/o {
+ match /menus/{shop}/cover.png {
+ allow read: if request.auth != null;
+ allow create, update: if request.auth != null && request.auth.token.get('role','') == 'restaurant' && request.auth.token.get('shop','') == shop && request.resource.size <= 2097152 && request.resource.contentType == 'image/png';
+ }
+}}

@@ -1,0 +1,238 @@
+{
+  "scope": "Synthetic nearest-driver and weighted-rule replay; no live provider calls.",
+  "rows": [
+    {
+      "id": "01",
+      "mode": "normal",
+      "candidates": [
+        {
+          "id": "B",
+          "km": 3,
+          "load": 0,
+          "eta": 14,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "B",
+      "selected": "B",
+      "source": "weighted rule"
+    },
+    {
+      "id": "02",
+      "mode": "normal",
+      "candidates": [
+        {
+          "id": "B",
+          "km": 4,
+          "load": 1,
+          "eta": 25,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "B",
+      "selected": "B",
+      "source": "weighted rule"
+    },
+    {
+      "id": "03",
+      "mode": "normal",
+      "candidates": [
+        {
+          "id": "A",
+          "km": 1,
+          "load": 1,
+          "eta": 35,
+          "online": true,
+          "age": 10
+        },
+        {
+          "id": "B",
+          "km": 3,
+          "load": 0,
+          "eta": 14,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "A",
+      "selected": "B",
+      "source": "weighted rule"
+    },
+    {
+      "id": "04",
+      "mode": "normal",
+      "candidates": [
+        {
+          "id": "A",
+          "km": 2,
+          "load": 0,
+          "eta": 12,
+          "online": true,
+          "age": 10
+        },
+        {
+          "id": "B",
+          "km": 2,
+          "load": 0,
+          "eta": 12,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "A",
+      "selected": "A",
+      "source": "weighted rule"
+    },
+    {
+      "id": "05",
+      "mode": "offline",
+      "candidates": [],
+      "nearest": null,
+      "selected": null,
+      "source": "no eligible driver"
+    },
+    {
+      "id": "06",
+      "mode": "normal",
+      "candidates": [],
+      "nearest": null,
+      "selected": null,
+      "source": "no eligible driver"
+    },
+    {
+      "id": "07",
+      "mode": "normal",
+      "candidates": [],
+      "nearest": null,
+      "selected": null,
+      "source": "no eligible driver"
+    },
+    {
+      "id": "08",
+      "mode": "staleA",
+      "candidates": [
+        {
+          "id": "B",
+          "km": 2,
+          "load": 1,
+          "eta": 15,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "B",
+      "selected": "B",
+      "source": "weighted rule"
+    },
+    {
+      "id": "09",
+      "mode": "normal",
+      "candidates": [
+        {
+          "id": "A",
+          "km": 0,
+          "load": 1,
+          "eta": 8,
+          "online": true,
+          "age": 10
+        },
+        {
+          "id": "B",
+          "km": 2,
+          "load": 0,
+          "eta": 10,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "A",
+      "selected": "B",
+      "source": "weighted rule"
+    },
+    {
+      "id": "10",
+      "mode": "normal",
+      "candidates": [
+        {
+          "id": "A",
+          "km": 25,
+          "load": 1,
+          "eta": 45,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "A",
+      "selected": "A",
+      "source": "weighted rule"
+    },
+    {
+      "id": "11",
+      "mode": "invalid-output",
+      "candidates": [
+        {
+          "id": "A",
+          "km": 1,
+          "load": 1,
+          "eta": 35,
+          "online": true,
+          "age": 10
+        },
+        {
+          "id": "B",
+          "km": 3,
+          "load": 0,
+          "eta": 14,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "A",
+      "selected": "B",
+      "source": "weighted rule"
+    },
+    {
+      "id": "12",
+      "mode": "timeout",
+      "candidates": [
+        {
+          "id": "A",
+          "km": 1,
+          "load": 1,
+          "eta": 35,
+          "online": true,
+          "age": 10
+        },
+        {
+          "id": "B",
+          "km": 3,
+          "load": 0,
+          "eta": 14,
+          "online": true,
+          "age": 10
+        }
+      ],
+      "nearest": "A",
+      "selected": "B",
+      "source": "weighted rule"
+    }
+  ],
+  "summary": {
+    "nearest": {
+      "assigned": 9,
+      "abstentions": 3,
+      "late": 4,
+      "lateRate": 0.4444444444444444,
+      "meanKm": 4.333333333333333
+    },
+    "selected": {
+      "assigned": 9,
+      "abstentions": 3,
+      "late": 1,
+      "lateRate": 0.1111111111111111,
+      "meanKm": 5.222222222222222
+    }
+  }
+}
